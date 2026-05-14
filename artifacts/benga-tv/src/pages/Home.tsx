@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ChevronDown, Zap, Shield, Flame, Wrench, ArrowRight, Instagram, Youtube, MapPin } from 'lucide-react';
-import { WhatsAppBot } from '@/components/WhatsAppBot';
+import { ChatBot } from '@/components/ChatBot';
 
 import img1 from "@assets/Screenshot_20260514_113954_Instagram_1778770238895.jpg";
 import img2 from "@assets/Screenshot_20260514_113943_Instagram_1778770238979.jpg";
@@ -347,7 +347,7 @@ export default function Home() {
         </div>
       </footer>
 
-      <WhatsAppBot />
+      <ChatBot />
     </div>
   );
 }
