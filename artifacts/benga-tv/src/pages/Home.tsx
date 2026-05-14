@@ -2,6 +2,7 @@ import React from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ChevronDown, Zap, Shield, Flame, Wrench, ArrowRight, Instagram, Youtube, MapPin } from 'lucide-react';
 import { ChatBot } from '@/components/ChatBot';
+import { Agendamento } from '@/components/Agendamento';
 
 import img1 from "@assets/Screenshot_20260514_113954_Instagram_1778770238895.jpg";
 import img2 from "@assets/Screenshot_20260514_113943_Instagram_1778770238979.jpg";
@@ -38,6 +39,7 @@ export default function Home() {
             <a href="#servicos" className="hover:text-primary transition-colors">Serviços</a>
             <a href="#sobre" className="hover:text-primary transition-colors">Sobre</a>
             <a href="#resultados" className="hover:text-primary transition-colors">Resultados</a>
+            <a href="#agendamento" className="hover:text-primary transition-colors">Agendar</a>
           </div>
           <a 
             href={WHATSAPP_URL} 
@@ -270,6 +272,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Agendamento />
 
       {/* CTA Section */}
       <section className="py-32 relative overflow-hidden border-t border-white/5">
